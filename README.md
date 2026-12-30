@@ -19,7 +19,7 @@
 - 删除 `cptest_flag` / `cptest_data` 两个历史探测 key 注入，并简化 `NPBuildTitle` 的纯日志输出参数。
 - 红线一字未动：SEP token 轮换表、末句占位 `U+034F`（CGJ）、`title` 构造 `cur + SEP + \n + next`、原生 objc runtime swizzle（不链接 libsubstrate，可与 VIP 插件共存）、异常原样透传不影响网易云。
 
-由于本插件无日志，出现对账问题时只能看 **CarPlayLyrics 侧日志**。
+配套显示端 CarPlayLyrics 3.2.1 同样物理删除了全部日志代码，**两端正式版均零日志、零 IO**，因此出现对账问题时没有日志可看：可直接读取系统 `nowPlayingInfo.title` 的原始值（含 SEP token 与末句占位 `U+034F`）确认发送端写入是否正确，再对照 CarPlay 显示判断显示端表现。
 
 ## 环境与依赖
 
