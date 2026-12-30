@@ -1,0 +1,9 @@
+Package: com.123bnb.neteaselyricssource
+Name: NeteaseLyricsSource
+Version: 1.0
+Architecture: iphoneos-arm64e
+Description: 网易云音乐 CarPlay 歌词源插件：把当前句与下一句歌词写进系统播放信息，供 CarPlayLyrics 插件在 CarPlay 上显示两行/三行歌词。
+Maintainer: 123bnb
+Author: 123bnb
+Section: Tweaks
+Depends: mobilesubstrate
